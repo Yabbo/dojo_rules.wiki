@@ -3,6 +3,8 @@ Welcome to the dojo_rules wiki! In this wiki we'll provide you with information 
 
 All members should read the rules
 
+Forked from [Deadly Viper](https://github.com/deadlyvipers)
+
 [link](https://github.com/deadlyvipers)
 
 Check out our [preferred rules](rules)! 
